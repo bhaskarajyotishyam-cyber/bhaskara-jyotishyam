@@ -1,6 +1,6 @@
 /* ============================================================================
    SITE_CONFIG: everything you need to fill in is here.
-   Replace the TODO_ values, save, and every page picks them up.
+   Change a value, save, and every page picks it up.
    (The website address is the one thing that lives in the HTML files instead,
    because link previews are read without running this script.)
    ========================================================================= */
@@ -13,15 +13,15 @@ const SITE_CONFIG = {
     // Support page
     coffeeUrl: 'https://buymeacoffee.com/bhaskarajyotishyam',
 
-    // Full addresses of the files. While one still says TODO_, its button
-    // stays visible and tells the visitor that the download is not up yet.
+    // Full addresses of the files, on the download page (release) of this repo.
+    // For a new version: change the version above, the tag and the file names here.
     downloads: {
-        windows: 'TODO_DOWNLOAD_URL_WINDOWS',                    // ….zip or .exe
-        macAppleSilicon: 'TODO_DOWNLOAD_URL_MAC_APPLE_SILICON',  // ….dmg
-        macIntel: 'TODO_DOWNLOAD_URL_MAC_INTEL',                 // ….dmg
-        linuxAppImage: 'TODO_DOWNLOAD_URL_LINUX_APPIMAGE',
-        linuxDeb: 'TODO_DOWNLOAD_URL_LINUX_DEB',
-        linuxRpm: 'TODO_DOWNLOAD_URL_LINUX_RPM',
+        windows: 'https://github.com/bhaskarajyotishyam-cyber/bhaskara-jyotishyam/releases/download/v2.7.0/BhaskaraJyotishyam-2.7.0-windows.zip',
+        macAppleSilicon: 'https://github.com/bhaskarajyotishyam-cyber/bhaskara-jyotishyam/releases/download/v2.7.0/BhaskaraJyotishyam-2.7.0-mac-apple-silicon.dmg',
+        macIntel: 'https://github.com/bhaskarajyotishyam-cyber/bhaskara-jyotishyam/releases/download/v2.7.0/BhaskaraJyotishyam-2.7.0-mac-intel.dmg',
+        linuxAppImage: 'https://github.com/bhaskarajyotishyam-cyber/bhaskara-jyotishyam/releases/download/v2.7.0/BhaskaraJyotishyam-2.7.0-x86_64.AppImage',
+        linuxDeb: 'https://github.com/bhaskarajyotishyam-cyber/bhaskara-jyotishyam/releases/download/v2.7.0/bhaskara-jyotishyam_2.7.0_amd64.deb',
+        linuxRpm: 'https://github.com/bhaskarajyotishyam-cyber/bhaskara-jyotishyam/releases/download/v2.7.0/bhaskara-jyotishyam-2.7.0-1.x86_64.rpm',
     },
 };
 
