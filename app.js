@@ -11,8 +11,7 @@ const SITE_CONFIG = {
     contactEmail: 'bhaskarajyotishyam@gmail.com',
 
     // Support page
-    upiId: 'TODO_UPI_ID',
-    kofiUrl: 'TODO_KOFI_URL',
+    coffeeUrl: 'https://buymeacoffee.com/bhaskarajyotishyam',
 
     // Full addresses of the files. While one still says TODO_, its button
     // stays visible and tells the visitor that the download is not up yet.
@@ -65,10 +64,7 @@ function linkDownload(link, key) {
 }
 for (const link of $$('[data-download]')) linkDownload(link, link.dataset.download);
 
-for (const link of $$('[data-kofi]')) {
-    if (isSet(SITE_CONFIG.kofiUrl)) link.href = SITE_CONFIG.kofiUrl;
-    else notYet(link, 'The Ko-fi page is not set yet.');
-}
+for (const link of $$('[data-coffee]')) link.href = SITE_CONFIG.coffeeUrl;
 
 /* ------------------------------------------------------------- navigation -- */
 const menuButton = $('.menu-button');

@@ -457,16 +457,10 @@ details[open] > summary .icon { rotate: 45deg; }
 .support-head { display: grid; gap: 22px; padding-top: clamp(64px, 9vw, 112px); }
 .support-head img { width: 84px; height: 84px; }
 .support-head h1 { font-size: clamp(40px, 5.6vw, 64px); }
-.ways { display: grid; grid-template-columns: 1fr 1fr; gap: var(--gap); margin-top: clamp(40px, 5vw, 60px); }
-.ways .card { display: flex; flex-direction: column; padding: 32px; }
-.ways .push { margin-top: auto; padding-top: 28px; }
-.qr { display: grid; place-items: center; width: 208px; aspect-ratio: 1; margin: 26px auto 0; border-radius: 8px; }
-.qr img { width: 100%; height: 100%; object-fit: contain; background: #fff; }
-.qr .placeholder { position: absolute; inset: 0; display: grid; place-items: center; border: 1px dashed var(--line-strong); border-radius: inherit; color: var(--text-3); font-size: 14px; text-align: center; line-height: 1.5; background: var(--centre); }
-.ways .facts { margin-top: 26px; }
-.upi { display: flex; align-items: center; gap: 8px; padding: 6px 6px 6px 16px; background: var(--centre); border: 1px solid var(--line-strong); border-radius: 6px; }
-.upi span { flex: 1; min-width: 0; color: var(--text); font-weight: 500; overflow-wrap: anywhere; line-height: 1.35; }
-.ways .button.gold { width: 100%; }
+.way { display: grid; grid-template-columns: 1fr 1fr; gap: 28px 48px; align-items: center; margin-top: clamp(40px, 5vw, 60px); padding: clamp(26px, 4vw, 40px); }
+.way h2 { font-size: 26px; letter-spacing: -.018em; margin-bottom: 12px; }
+.way .button { width: 100%; margin-top: 28px; }
+.way h3 { font-size: 17px; margin-bottom: 14px; }
 .other { margin-top: clamp(56px, 7vw, 88px); padding-bottom: clamp(84px, 11vw, 140px); }
 .other h2 { font-size: 26px; letter-spacing: -.018em; }
 .other ul { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; margin-top: 24px; }
@@ -475,7 +469,7 @@ details[open] > summary .icon { rotate: 45deg; }
 .text-link { color: var(--accent); text-decoration-color: rgba(207, 166, 91, .4); text-underline-offset: 4px; transition: color .2s, text-decoration-color .2s; }
 .text-link:hover { color: var(--accent-bright); text-decoration-color: currentColor; }
 @media (max-width: 720px) {
-    .ways, .other ul { grid-template-columns: 1fr; }
+    .way, .other ul { grid-template-columns: 1fr; }
     .other ul { gap: 22px; }
 }
 
